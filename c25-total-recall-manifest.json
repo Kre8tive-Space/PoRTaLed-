@@ -1,0 +1,27 @@
+{
+  "repo": "Kre8tive-Space/PoRTaLed-",
+  "stack": [
+    ".gitignore(1)",
+    "no_ext(1)",
+    ".md(1)",
+    ".html(1)"
+  ],
+  "what_it_does": "Global Monitoring system",
+  "file_count": 4,
+  "vercel_url": "https://po-r-ta-led-beta.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/PoRTaLed-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/PoRTaLed-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/https-github-com-faceprintpay-portaled-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/https-github.com-FacePrintPay-PoRTaLed-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/https-github.com-FacePrintPay-PoRTaLed-Nasa1/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/https-github.com-FacePrintPay-PoRTaLed-Nasa1/onboarding.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/https-github.com-FacePrintPay-PoRTaLed-Nasa1/docs/INSTRUCTIONS.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/https-github.com-FacePrintPay-PoRTaLed-Nasa1/docs/about_section_instructions.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/https-github-com-faceprintpay-portaled-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/https-github.com-FacePrintPay-PoRTaLed-Nasa1/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/https-github.com-FacePrintPay-PoRTaLed-Nasa1/onboarding.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/https-github.com-FacePrintPay-PoRTaLed-Nasa1/docs/INSTRUCTIONS.md"
+  ],
+  "synced_at": "2026-12-21T21:05:55.876136"
+}
